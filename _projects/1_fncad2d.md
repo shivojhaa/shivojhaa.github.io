@@ -9,6 +9,9 @@ category: research
 <style>
 .fv{--fv-line:var(--global-divider-color,#d0d7de);--fv-card:var(--global-card-bg-color,#fff);--fv-ac:var(--global-theme-color,#2a7ae2);margin:1.5rem 0 3rem}
 .fv *{box-sizing:border-box}
+.fv-wip{margin:0 0 18px;padding:14px 18px;border:1px dashed var(--fv-line);border-left:3px solid var(--fv-ac);border-radius:12px;font-size:.92rem;line-height:1.5}
+.fv-wip b{display:block;margin-bottom:.2rem;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+.fv-wip ol{margin:.4rem 0 0 1.2rem;padding:0}
 .fv-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .fv-tile{display:flex;flex-direction:column;gap:.4rem;align-items:flex-start;text-align:left;padding:22px 22px 20px;border:1px solid var(--fv-line);border-radius:16px;background:var(--fv-card);color:inherit;cursor:pointer;font:inherit;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
 .fv-tile:hover,.fv-tile:focus-visible{transform:translateY(-2px);border-color:var(--fv-ac);box-shadow:0 8px 24px rgba(0,0,0,.12);outline:none}
@@ -27,6 +30,17 @@ category: research
 .fv-wide{grid-column:1/-1}
 @media(max-width:700px){.fv-tiles,.fv-grid{grid-template-columns:1fr}}
 </style>
+
+<div class="fv-wip">
+<b>Work in progress</b>
+This page is still being built. FnCAD is validating more devices, and each one will be added here as it is finished. Next:
+<ol>
+<li>An AlGaN/GaN HEMT, comparing Monte Carlo with FnCAD</li>
+<li>EPFL power diodes</li>
+<li>UW-Madison diodes</li>
+<li>AlGaN-channel HEMTs</li>
+</ol>
+</div>
 
 <div class="fv-tiles">
 <button class="fv-tile" type="button" aria-expanded="false" aria-controls="fv-si" data-target="fv-si">
