@@ -1,6 +1,6 @@
 ---
 layout: page
-title: MY FIRST (FAILED) PA
+title: PA
 description: Design, fabrication and characterization of an RF power amplifier for the 0.8 to 1.2 GHz band using a SKY65050 GaAs pHEMT. It was our first amplifier and it failed to meet specifications, with a leftward shift of 300-400 MHz.
 img: assets/img/projects/pa_board.png
 importance: 3

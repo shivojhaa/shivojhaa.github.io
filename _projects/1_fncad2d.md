@@ -1,6 +1,7 @@
 ---
 layout: page
 title: FNCAD2D
+img: assets/img/projects/fncad_iv.png
 importance: 1
 category: research
 ---
