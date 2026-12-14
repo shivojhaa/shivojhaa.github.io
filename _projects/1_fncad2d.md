@@ -46,7 +46,7 @@ This page is still being built. FnCAD is validating more devices, and each one w
 <button class="fv-tile" type="button" aria-expanded="false" aria-controls="fv-si" data-target="fv-si">
 <svg viewBox="0 0 24 24"><path d="M3 17h5l3-10 3 14 3-8h4"/></svg>
 <b>Silicon verification</b>
-<span>PN diode, small-signal and Smith chart, 180 nm MOSFET</span>
+<span>PN diode, Schottky diode Smith chart, 180 nm MOSFET</span>
 </button>
 <button class="fv-tile" type="button" aria-expanded="false" aria-controls="fv-gan" data-target="fv-gan">
 <svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
@@ -60,7 +60,7 @@ This page is still being built. FnCAD is validating more devices, and each one w
 <figure class="fv-fig"><div class="fv-img"><img data-zoomable src="/assets/img/fncad/si_pn_equilibrium.png" alt="PN diode band diagram at equilibrium" loading="lazy"></div><figcaption><b>PN diode, equilibrium</b>Conduction band, valence band and the flat Fermi level across the junction.</figcaption></figure>
 <figure class="fv-fig"><div class="fv-img"><img data-zoomable src="/assets/img/fncad/si_pn_forward.png" alt="PN diode band diagram under forward bias" loading="lazy"></div><figcaption><b>PN diode, forward bias</b>Bands with the electron and hole quasi-Fermi levels, F<sub>n</sub> and F<sub>p</sub>.</figcaption></figure>
 <figure class="fv-fig fv-wide"><div class="fv-img"><img data-zoomable src="/assets/img/fncad/si_cg_frequency.webp" alt="Small-signal conductance and capacitance against frequency" loading="lazy"></div><figcaption><b>Small-signal G and C versus frequency</b>Conductance and capacitance from 1 kHz to 10 GHz at 0.30 V.</figcaption></figure>
-<figure class="fv-fig"><div class="fv-img"><img data-zoomable src="/assets/img/fncad/si_smith_s11.png" alt="S11 on a Smith chart" loading="lazy"></div><figcaption><b>S11 on the Smith chart</b>Reflection coefficient from the same small-signal solution.</figcaption></figure>
+<figure class="fv-fig"><div class="fv-img"><img data-zoomable src="/assets/img/fncad/si_smith_s11.png" alt="S11 on a Smith chart" loading="lazy"></div><figcaption><b>Si Schottky diode, S11 on the Smith chart</b>Reflection coefficient of a basic silicon Schottky diode, swept in frequency.</figcaption></figure>
 <figure class="fv-fig"><div class="fv-img"><img data-zoomable src="/assets/img/fncad/si_mosfet_idvd.png" alt="Silicon MOSFET output characteristics against Sentaurus" loading="lazy"></div><figcaption><b>180 nm Si MOSFET, I<sub>D</sub>–V<sub>D</sub></b>Output curves at V<sub>G</sub> = 0.3, 0.6, 0.9 and 1.2 V. Lines are FnCAD2D, circles are Sentaurus.</figcaption></figure>
 <figure class="fv-fig fv-wide"><div class="fv-img"><img data-zoomable src="/assets/img/fncad/si_mosfet_mesh.webp" alt="Delaunay mesh and Voronoi cells of the MOSFET" loading="lazy"></div><figcaption><b>180 nm Si MOSFET, mesh</b>Delaunay triangles with their Voronoi control volumes: 8180 nodes, 15942 triangles.</figcaption></figure>
 </div>
