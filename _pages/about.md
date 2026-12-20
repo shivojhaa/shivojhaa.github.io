@@ -64,6 +64,8 @@ latest_posts:
     .home-highlights a { grid-template-columns: minmax(0, 38%) 1fr; align-items: center; gap: 1rem; }
   }
   .home-quote { margin: 1.75rem 0 1.5rem; border-left: 2px solid var(--global-theme-color); padding: .15rem 0 .15rem 1rem; }
+  .home-quote p { margin: 0 0 .5rem; }
+  .home-quote figcaption { font-size: .94rem; }
   @media (max-width: 575px) {
     .home-contact { width: 100%; margin: 1.25rem auto 1.75rem; }
     .home-contact .contact-icons { font-size: 2rem; }
@@ -110,4 +112,8 @@ This is my personal portfolio where I focus on outlining my current personal pro
   </div>
 </div>
 
-<p class="home-quote">After I left Bayer, my colleague Dr. Benjamin S. Goldschmidt wrote to tell me the team was still using and improving the setup I helped build. <em>“Thank you again for all the great work you did.”</em></p>
+<figure class="home-quote">
+  <p>After I left Bayer, a colleague wrote to tell me the team was still using and improving the setup I helped build.</p>
+  <p><em>“Thank you again for all the great work you did. It really did help and is allowing us to have a very powerful tool to understand many things … with our injectors.”</em></p>
+  <figcaption>— Dr. Benjamin S. Goldschmidt, Staff Engineer, Bayer · Pittsburgh, PA</figcaption>
+</figure>

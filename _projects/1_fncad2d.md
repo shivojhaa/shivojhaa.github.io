@@ -647,7 +647,7 @@ results = []&#10;
 <section class="fv-panel" id="fv-gan" aria-labelledby="fv-gan-title" hidden>
 <h3 id="fv-gan-title">Choose a GaN device</h3>
 <details class="fv-case" name="fv-gan-cases" id="fv-drdo">
-  <summary><span><b>DRDO Transistor</b><small>0.15 μm AlGaN/GaN HEMT · Structure, output and transfer curves</small></span></summary>
+  <summary><span><b>Raychaudhuri et al. · 0.15 μm AlGaN/GaN HEMT</b><small>DRDO · Device structure, output and transfer characteristics</small></span></summary>
   <div class="fv-study">
     <figure class="fv-device fv-device-wide">
       <img data-zoomable src="/assets/img/fncad/drdo-algan-fig1.jpg" width="847" height="451" loading="lazy" alt="DRDO AlGaN/GaN HEMT cross section and top-view scanning electron micrograph. The 0.15 μm gate sits above a 25 nm AlGaN barrier and the electron channel in GaN.">
@@ -679,7 +679,7 @@ results = []&#10;
 </details>
 
 <details class="fv-case" name="fv-gan-cases" id="fv-tunga">
-  <summary><span><b>AlGaN/GaN HEMT</b><small>Tunga et al. · Electron temperature, drain current and transient self-heating</small></span></summary>
+  <summary><span><b>Tunga et al. · 0.2 μm AlGaN/GaN HEMT</b><small>Electron temperature, drain current and transient self-heating</small></span></summary>
   <div class="fv-study">
     <figure class="fv-device fv-heat">
       <img data-zoomable src="/assets/img/fncad/tunga-algan-gan-hemt.png" width="893" height="450" loading="lazy" alt="Tunga et al.’s AlGaN/GaN HEMT cross section. The 0.2 μm gate lies 0.3 μm from the source and 0.5 μm from the drain. A 20 nm AlGaN barrier sits above 2 μm of GaN on 50 μm of SiC.">
@@ -738,7 +738,7 @@ results = []&#10;
 </details>
 
 <details class="fv-case" name="fv-gan-cases" id="fv-epfl">
-  <summary><span><b>EPFL DFE HEMT</b><small>45 nm gate · Output and transfer curves, preliminary RF results</small></span></summary>
+  <summary><span><b>Gur et al. · 45 nm DFE GaN HEMT</b><small>EPFL · Output and transfer characteristics, preliminary RF results</small></span></summary>
   <div class="fv-study">
     <div class="fv-scales" data-plot-switch role="group" aria-label="EPFL DFE HEMT results" hidden>
       <button type="button" aria-pressed="true" aria-controls="fv-epfl-dc">Structure and DC curves</button>
@@ -787,7 +787,7 @@ results = []&#10;
 </details>
 
 <details class="fv-case" name="fv-gan-cases" id="fv-werquin">
-  <summary><span><b>Werquin et al. · Planar AlGaN/GaN HEMT</b><small>imec and CNRS · 1.5 μm gate · DC output characteristics</small></span></summary>
+  <summary><span><b>Werquin et al. · 1.5 μm planar AlGaN/GaN HEMT</b><small>imec and CNRS · DC output characteristics</small></span></summary>
   <div class="fv-study">
     <figure class="fv-device">
       <img data-zoomable src="/assets/img/fncad/werquin-gan-fig1.png" width="1296" height="800" loading="lazy" alt="Werquin et al., Figure 1. Planar HEMT with a 21 nm AlGaN barrier on 4.5 μm of GaN grown on sapphire. Argon-implanted regions on either side isolate the device.">
