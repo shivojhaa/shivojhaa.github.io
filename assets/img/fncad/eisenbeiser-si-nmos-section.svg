@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="1520" height="720" font-family="Arial, sans-serif" text-anchor="middle" font-size="25" fill="#172539">
+  <title>Silicon NMOS cross section</title>
+  <desc>Schematic based on the fabrication description in Eisenbeiser et al. (2000), DOI 10.1063/1.126023. The channel dimension is the effective length. Passivation is omitted and vertical layers are enlarged.</desc>
+  <rect width="760" height="360" fill="white"/>
+  <g stroke="#253248" stroke-width="2.4">
+    <rect x="24" y="176" width="712" height="159" fill="#fce0e6"/>
+    <path d="M24 176h213v41q0 35 -35 35H24Z M736 176H523v41q0 35 35 35h178Z" fill="#86c6f6"/>
+    <rect x="24" y="116" width="712" height="47" fill="#a9e6db"/>
+    <rect x="24" y="163" width="712" height="13" fill="#ffe6ae"/>
+    <rect x="200" y="65" width="360" height="51" fill="#f6c76b"/>
+    <path d="M60 65h110v111H60Z M590 65h110v111H590Z" fill="#465975"/>
+  </g>
+  <text x="115" y="45">Source</text>
+  <text x="380" y="45">Gate</text>
+  <text x="645" y="45">Drain</text>
+  <g font-weight="bold">
+    <text x="115" y="129" fill="white">Al–Si</text>
+    <text x="645" y="129" fill="white">Al–Si</text>
+    <text x="380" y="99">TaN / a-Si</text>
+    <text x="380" y="148">SrTiO₃ · 11 nm</text>
+    <text x="115" y="221" font-size="30">n⁺</text>
+    <text x="645" y="221" font-size="30">n⁺</text>
+  </g>
+  <path d="M241 216h80 M439 216h80" stroke="#253248" stroke-width="2"/>
+  <path d="M238 216l15 -6v12z M522 216l-15 -6v12z"/>
+  <text x="380" y="224">1.2 μm</text>
+  <text x="380" y="301"><tspan font-weight="bold">Si p-well</tspan> · ≈ 10¹⁷ cm⁻³</text>
+</svg>

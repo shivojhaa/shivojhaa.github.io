@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="1520" height="720" font-family="Arial, sans-serif" text-anchor="middle" font-size="25" fill="#172539">
+  <title>Silicon MOS capacitor cross section</title>
+  <desc>Schematic based on the fabrication description in Eisenbeiser et al. (2000), DOI 10.1063/1.126023. Layer thicknesses are exaggerated for visibility.</desc>
+  <rect width="760" height="360" fill="white"/>
+  <g stroke="#253248" stroke-width="2.4">
+    <rect x="78" y="65" width="348" height="51" fill="#f6c76b"/>
+    <rect x="24" y="116" width="456" height="47" fill="#a9e6db"/>
+    <rect x="24" y="163" width="456" height="13" fill="#ffe6ae"/>
+    <rect x="24" y="176" width="456" height="113" fill="#fce0e6"/>
+    <rect x="24" y="289" width="456" height="46" fill="#465975"/>
+  </g>
+  <g fill="none" stroke="#253248" stroke-width="2">
+    <path d="M78 20v35 M426 20v35 M82 37h108 M314 37h108"/>
+    <path d="M429 90h106 M480 139h55 M480 169h32l23 28 M480 312h55"/>
+  </g>
+  <path d="M79 37l15 -6v12z M425 37l-15 -6v12z"/>
+  <text x="252" y="45">400 μm</text>
+  <g font-weight="bold">
+    <text x="252" y="99">Cr₂N / a-Si</text>
+    <text x="252" y="148">SrTiO₃</text>
+    <text x="252" y="224">p-type Si</text>
+    <text x="252" y="321" fill="white">Al</text>
+  </g>
+  <text x="252" y="260">2 × 10¹⁵ cm⁻³</text>
+  <g text-anchor="start" font-size="24">
+    <text x="549" y="98">Top electrode</text>
+    <text x="549" y="147">11 nm</text>
+    <text x="549" y="205">Amorphous</text>
+    <text x="549" y="235">layer ≈ 0.7 nm</text>
+    <text x="549" y="320">Back contact</text>
+  </g>
+</svg>
