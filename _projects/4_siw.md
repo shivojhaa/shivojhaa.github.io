@@ -28,4 +28,4 @@ We measured it on a Keysight FieldFox VNA. The waveguide has broadband transmiss
 
 The power divider reuses our SIW design, with an iris, an additional wall of vias, between ports 2 and 3. Late in the design we had to change the via pitch from 2 mm to 4 mm, because the large number of vias made the board non-manufacturable with the equipment at MSU. In simulation this decreased the bandwidth by about 0.4 GHz.
 
-The FieldFox only has two ports and we did not terminate the third port with a 50 Ω load, so we see resonance in our S-parameters and no isolation between ports 2 and 3. Because of this we can only call the power divider functional in a simulated environment.
+We left the third port open during the two-port VNA measurement. I’d need to repeat it with a 50 Ω load on the unused port before I could compare the results with HFSS.

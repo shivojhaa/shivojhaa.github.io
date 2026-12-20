@@ -322,7 +322,7 @@ body > .medium-zoom-image--opened{z-index:1041}
   <p>I’m grateful to <strong>Scott Risdon</strong> for introducing me to <strong>Dr. Nicholas Miller</strong>, who helped me build my first 1D drift-diffusion solver.</p>
 </aside>
 
-<p>During my undergraduate research (ECE 499), I developed the original 1D version of FnCAD using Sentaurus-style device region definitions. To model both lateral and vertical carrier transport in HEMTs, I wrote the entire 2D version of FnCAD from scratch. I implemented Fermi Kinetics Transport (FKT) for electron heat flow and added lattice self-heating. I’m still working on small-signal extraction. The main difficulty has been converting my FnCAD results into a compact model for RF circuit simulations.</p>
+<p>During my undergraduate research (ECE 499), I developed the original 1D version of FnCAD using Sentaurus-style device region definitions. To model both lateral and vertical carrier transport in HEMTs, I wrote the entire 2D version of FnCAD from scratch. I implemented Fermi Kinetics Transport (FKT) for electron heat flow and added lattice self-heating. I can calculate the Y-parameters in FnCAD. I’m still working on getting a compact model from them that reproduces the measured S-parameters. For the EPFL HEMT, one thing I’m trying to account for is how the source and drain access impedances change with frequency.</p>
 
 <h2 id="fv-electrothermal">Full electrothermal coupling</h2>
 <p>With FKT, I alternate between solving the transport equations and the lattice heat equation. I use the power transferred from the electrons to the lattice as the heat source. Each time I update the lattice temperature, the mobility and drain current change, which in turn changes the heat source. The difficulty is getting the current and temperature to converge at the same bias point. For now, I hold the lattice temperature at its DC profile during the FKT small-signal solve. I’m working on solving for the change in lattice temperature due to the AC signal and feeding that change back into the drain current calculation.</p>
@@ -631,6 +631,7 @@ results = []&#10;
 </dialog>
 
 <h2 id="fv-validation">Validation results</h2>
+<p>For the 180 nm silicon MOSFET, my drain currents differed from Sentaurus by <strong>6.2% on average</strong> across 96 bias points. I didn’t fit any parameters to the Sentaurus curves.</p>
 <p class="fv-note">I calibrated some of the III-nitride (III-N) models using carrier mobilities and sheet charge densities reported in the cited papers. For the silicon FETs, I used the specified device parameters and solved the transport equations directly without any calibration.</p>
 <div class="fv-tiles" role="group" aria-labelledby="fv-validation">
   <button class="fv-tile" type="button" aria-expanded="false" aria-controls="fv-gan">
@@ -679,7 +680,7 @@ results = []&#10;
 </details>
 
 <details class="fv-case" name="fv-gan-cases" id="fv-tunga">
-  <summary><span><b>Tunga et al. · 0.2 μm AlGaN/GaN HEMT</b><small>Electron temperature, drain current and transient self-heating</small></span></summary>
+  <summary><span><b>Tunga et al. · 0.2 μm AlGaN/GaN HEMT</b><small>Illinois &amp; Michigan State University · Electron temperature, drain current and transient self-heating</small></span></summary>
   <div class="fv-study">
     <figure class="fv-device fv-heat">
       <img data-zoomable src="/assets/img/fncad/tunga-algan-gan-hemt.png" width="893" height="450" loading="lazy" alt="Tunga et al.’s AlGaN/GaN HEMT cross section. The 0.2 μm gate lies 0.3 μm from the source and 0.5 μm from the drain. A 20 nm AlGaN barrier sits above 2 μm of GaN on 50 μm of SiC.">
@@ -838,7 +839,8 @@ results = []&#10;
         <figcaption>
           <b>Drain current at four gate voltages</b>
           The solid lines show my FnCAD results. The crosses show selected points from the Sentaurus data.<br>
-          I used the same junction depth (70 nm) and gate work function (4.08 eV) as in the <a href="https://github.com/Alisama20/MOSFET-TCAD-Sentaurus/blob/master/sentaurus/gtree.dat#L7-L14" target="_blank" rel="noopener noreferrer">Sentaurus simulation</a>.
+          I used the same junction depth (70 nm) and gate work function (4.08 eV) as in the <a href="https://github.com/Alisama20/MOSFET-TCAD-Sentaurus/blob/master/sentaurus/gtree.dat#L7-L14" target="_blank" rel="noopener noreferrer">Sentaurus simulation</a>.<br>
+          I used the mean absolute percentage difference across four gate biases, excluding zero drain bias. Since the two solvers used different drain voltage steps, I linearly interpolated the Sentaurus currents at the drain voltages I used in FnCAD.
         </figcaption>
       </figure>
     </div>

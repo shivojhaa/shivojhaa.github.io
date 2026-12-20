@@ -80,7 +80,7 @@ latest_posts:
 </style>
 <div class="hero-mountains" aria-hidden="true"></div>
 
-This is my personal portfolio where I focus on outlining my current personal projects and detail my life in more detail. I’m an Indian who has spent a major part of his life in Tbilisi, Georgia and spent time working and studying in the United States. I enjoy building things, and my ultimate goal here is to build multiple discrete RF components from discrete parts and showcase my current projects.
+I started writing FnCAD as a 1D drift-diffusion solver during my undergraduate research at MSU. I wanted to simulate GaN HEMTs, so I ended up writing the 2D version from scratch in Python. I also enjoy building RF circuits out of discrete components. I’m currently working on a 3 GHz radar front end for MSU Unmanned Systems. I’m from India, spent much of my life in Tbilisi, Georgia, and have studied and worked in the U.S.
 
 <div class="social home-contact">
   <div class="contact-icons">
@@ -113,7 +113,7 @@ This is my personal portfolio where I focus on outlining my current personal pro
 </div>
 
 <figure class="home-quote">
-  <p>After I left Bayer, a colleague wrote to tell me the team was still using and improving the setup I helped build.</p>
+  <p>At Bayer, I helped build an imaging setup for the injector team. After I left, my colleague Dr. Benjamin S. Goldschmidt wrote to tell me they were still using and improving it.</p>
   <p><em>“Thank you again for all the great work you did. It really did help and is allowing us to have a very powerful tool to understand many things … with our injectors.”</em></p>
   <figcaption>— Dr. Benjamin S. Goldschmidt, Staff Engineer, Bayer · Pittsburgh, PA</figcaption>
 </figure>

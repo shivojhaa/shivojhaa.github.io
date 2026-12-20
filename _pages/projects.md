@@ -14,7 +14,7 @@ cards:
     summary: I built Fermi Electron CAD, a 2D semiconductor device simulator, from scratch in Python. I use it to see where current flows, where electrons gain energy and how silicon and GaN devices heat up.
   - url: /projects/3ghz-front-end/
     title: 3.0 GHz FRONT-END BOARD (current)
-    summary: I’m designing a 3.0 GHz front end for MSU Unmanned Systems to detect low-RCS targets at 300 m. My first preamp operated from 1.2 to 1.8 GHz, so I redesigned the input match.
+    summary: I’m designing the preamp and class AB power amplifier for a 3 GHz radar at MSU. Our goal is to detect drones with a low radar cross section at 300 m.
   - url: /projects/8_capstone/
     title: AlGaN SCHOTTKY CONTACTS
     summary: For my capstone, I used a genetic algorithm to try about 10,000 designs. In simulation, the tunneling width nearly halved, but reverse leakage went up.
@@ -32,10 +32,10 @@ cards:
     summary: We built a fifth-order Chebyshev filter using alternating wide and narrow traces. It met our specs with just 0.356 dB of passband ripple.
   - url: /projects/4_siw/
     title: SIW AND POWER DIVIDER
-    summary: Our substrate integrated waveguide matched the simulation. We left the divider’s third port unterminated, so we couldn’t verify it on the bench.
+    summary: Our waveguide measurements agreed with HFSS to within 0.5 dB. We had to double the via spacing on the divider to get it fabricated at MSU. In simulation, that cost us about 400 MHz of bandwidth.
   - url: /projects/2_pa/
     title: RF POWER AMPLIFIER
-    summary: On our first try we got almost no gain. On the second, we got 14 dB at 0.5 GHz, well below our target band of 0.8 to 1.2 GHz.
+    summary: We designed our first amplifier for 0.8 to 1.2 GHz and measured 14 dB of gain at 0.5 GHz. Our EM simulation actually predicted the shift. We’d left out the electrical length of the traces between the pads in our circuit model.
 ---
 
 <style>

@@ -37,7 +37,7 @@ category: research
     #rf-front .rf-layout { grid-template-columns: minmax(0,1fr); gap: 1rem; }
   }
 </style>
-<p>I’m designing a 3.0 GHz front-end board for <a href="https://sites.google.com/msu.edu/unmannedsystems/home?pli=1&amp;authuser=0" target="_blank" rel="noopener noreferrer">MSU Unmanned Systems</a>. Our goal is to detect targets with a low radar cross section (RCS) at 300 m. I’m using a Mini-Circuits SAV-541 in the preamp to drive an NXP AFT-series LDMOS transistor in the class AB power amplifier. I built the first iteration of the preamp on FR408HR. I designed it for 3.0 GHz, but it operated from 1.2 to 1.8 GHz. Given how far the frequency shifted, I redesigned the input match with a higher Q to give myself more room to tune the center frequency. The current preamp is unconditionally stable from 10 MHz to 5 GHz.</p>
+<p>I’m designing a 3.0 GHz front-end board for <a href="https://sites.google.com/msu.edu/unmannedsystems/home?pli=1&amp;authuser=0" target="_blank" rel="noopener noreferrer">MSU Unmanned Systems</a>. Our goal is to detect targets with a low radar cross section (RCS) at 300 m. I’m using a Mini-Circuits SAV-541 in the preamp to drive an NXP AFT-series LDMOS transistor in the class AB power amplifier. I designed the first preamp for 3 GHz. Once I built it on FR408HR, it operated from 1.2 to 1.8 GHz. On the second layout, I changed the input matching network to give myself more room to tune the center frequency. The current preamp is unconditionally stable from 10 MHz to 5 GHz.</p>
 <p>I’m currently designing the LDMOS power amplifier using load-pull. I’m looking at how the output power and efficiency vary with the load impedance at 3.0 GHz. Once I choose a load impedance, I’ll use it to design the output matching network. For the interstage match, I need to account for the input impedance of the LDMOS transistor and how much power the SAV-541 can deliver before it starts to compress.</p>
 <div class="rf-views" role="group" aria-label="Preamp design and results" hidden>
   <button type="button" aria-pressed="true" aria-controls="rf-original">First board</button>
@@ -68,7 +68,7 @@ category: research
   </figure>
   <figure id="rf-input" class="rf-layout">
     <div class="rf-image"><img data-zoomable src="/assets/img/rf-front-end/preamp-input-match.png" width="501" height="645" loading="lazy" alt="Preamp input matching network with the horizontal feed, pads and via arrays above and below it."></div>
-    <figcaption><strong>Preamp input match</strong>With the first board operating well below 3.0 GHz, I wanted to be able to tune the input match over a larger frequency range.</figcaption>
+    <figcaption><strong>Preamp input match</strong>I redesigned the input match with a higher Q to give myself more room to tune the center frequency.</figcaption>
   </figure>
 </div>
 <p><a href="/projects/">← All projects</a></p>
